@@ -20,18 +20,6 @@
       "link": "https://drive.google.com/file/d/1KFvatmGnUwm0Ql6UYFD_Xk3QPFhMP3Ij/view?usp=sharing"
     },
     {
-      "title": "ระบบติดตามการขาดเรียน นักเรียน นักศึกษา วิทยาลัยพณิชยการเชตุพน",
-      "date": "19/8/2569",
-      "type": "WEB",
-      "link": "https://sats.chetupon.ac.th/"
-    },
-    {
-      "title": "ตารางสอบปลายภาคเรียนที่ 1 ปีการศึกษา 2569",
-      "date": "3/9/2569",
-      "type": "WEB",
-      "link": "https://watpolccc.github.io/examche/"
-    },
-    {
       "title": "ประกาศรายชื่อนักเรียน นักศึกษา ที่ไม่มีสิทธิ์เข้ารับการวัดและประเมินผลปลายภาคเรียนที่ 1 ปีการศึกษา 2569",
       "date": "3/9/2569",
       "type": "PDF",
@@ -42,6 +30,12 @@
       "date": "24/9/2569",
       "type": "JPG",
       "link": "https://drive.google.com/file/d/120WBLj7S3aoZ-75VVrDDQmd0-4BSIH1m/view?usp=sharing"
+    },
+    {
+      "title": "การตั้งค่าคะแนนเก็บในระบบ RMS ",
+      "date": "7/12/2569",
+      "type": "Video",
+      "link": "https://drive.google.com/drive/folders/1Et80FUTbweUPAnb90p_fLvx9s-62ukFN?usp=sharing"
     }
   ],
   "documents": [
@@ -228,6 +222,6 @@
       "imageUrl": "https://drive.google.com/file/d/1i5BxfPm61XYsc4WTOcvNP6C5W6B1Hsxj/view?usp=drive_link"
     }
   ],
-  "generatedAt": "2026-12-06T15:30:30.867Z",
-  "syncedAt": "2026-12-06T15:30:30.890Z"
+  "generatedAt": "2026-12-06T17:12:20.148Z",
+  "syncedAt": "2026-12-06T17:12:20.659Z"
 }
