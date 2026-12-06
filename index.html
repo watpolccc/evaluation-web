@@ -1,336 +1,143 @@
 <!DOCTYPE html>
-<!-- ======================================================= -->
-<!-- 🖤 โหมดไว้อาลัย (Mourning Mode)                          -->
-<!--   ค่าเริ่มต้นเมื่อเข้าเว็บครั้งแรก:                         -->
-<!--   เปิด: <html lang="th" class="mourning">                -->
-<!--   ปิด: <html lang="th">  (ลบ class="mourning" ออก)       -->
-<!--   ผู้เข้าชมกดสวิตช์ "ไว้อาลัย" บนแถบเมนูเพื่อสลับเองได้      -->
-<!--   และเบราว์เซอร์จะจำค่าที่เลือกไว้                         -->
-<!--   เมื่อเปิด เว็บจะเป็นโทนสีเทาและมีริบบิ้นดำข้างโลโก้       -->
-<!--   ปรับความเข้มของสีเทาได้ที่ --mourning-grayscale ใน styles.css -->
-<!-- ======================================================= -->
 <html lang="th" class="mourning">
 <head>
     <meta charset="UTF-8">
-    <!-- ใช้ค่าโหมดไว้อาลัยที่ผู้เข้าชมเลือกไว้ก่อนแสดงผล (ป้องกันหน้าเว็บกะพริบสี) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>งานวัดผลและประเมินผล วิทยาลัยพณิชยการเชตุพน</title>
+    <meta name="description" content="แบบฟอร์ม ระเบียบ คู่มือ ประกาศ และสถิติของงานวัดผลและประเมินผล วิทยาลัยพณิชยการเชตุพน">
+    <meta property="og:title" content="งานวัดผลและประเมินผล วิทยาลัยพณิชยการเชตุพน">
+    <meta property="og:description" content="ค้นหาแบบฟอร์ม ระเบียบ คู่มือ และประกาศของงานวัดผล">
+    <meta property="og:image" content="assets/img/hero-campus.jpg">
+    <link rel="icon" type="image/png" href="assets/img/college-emblem.png">
     <script>
         (function () {
             try {
-                var saved = localStorage.getItem('mourningMode');
-                if (saved === 'on') document.documentElement.classList.add('mourning');
-                if (saved === 'off') document.documentElement.classList.remove('mourning');
+                var saved = localStorage.getItem("mourningMode");
+                if (saved === "on") document.documentElement.classList.add("mourning");
+                if (saved === "off") document.documentElement.classList.remove("mourning");
             } catch (e) {}
         })();
     </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>งานวัดผลและประเมินผล วิทยาลัยพณิชยการเชตุพน</title>
-    <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1vGIYgOy7HBq8OpqTmUyGze7jjKxZcJ_q">
-    <link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1vGIYgOy7HBq8OpqTmUyGze7jjKxZcJ_q">
-    
-    <!-- Tailwind CSS สำหรับจัดรูปแบบการแสดงผลแบบมีสไตล์ -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Lucide Icons สำหรับไอคอนประกอบทั้งหมดในระบบ -->
+    <link rel="stylesheet" href="shared/theme.css?v=20261206h">
+    <link rel="stylesheet" href="home/home.css?v=20261206h">
     <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
-
-    <!-- Google Fonts: ใช้ Sarabun เป็นฟอนต์หลักเพื่อความเป็นทางการระดับสถาบันศึกษา -->
-    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261020">
+    <script type="importmap">
+    {
+        "imports": {
+            "./home/router.js": "./home/router.js?v=20261206h",
+            "./shared/site-chrome.js": "./shared/site-chrome.js?v=20261206h",
+            "./shared/site-data.js": "./shared/site-data.js?v=20261206h",
+            "./shared/visuals.js": "./shared/visuals.js?v=20261206h"
+        }
+    }
+    </script>
+    <script type="module" src="home/home.js?v=20261206h"></script>
 </head>
-<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+<body>
+    <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+    <header data-site-header></header>
 
-    <!-- แถบเมนูด้านบน (Navigation Bar) -->
-    <nav class="bg-white shadow-md sticky top-0 z-50 border-b border-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20">
-                <a href="#home" data-target="home" class="flex items-center cursor-pointer" aria-label="หน้าแรก งานวัดผลและประเมินผล">
-                    <!-- ริบบิ้นไว้ทุกข์ แสดงเฉพาะเมื่อเปิดโหมดไว้อาลัย -->
-                    <svg class="mourning-ribbon w-6 h-9 mr-2 flex-shrink-0" viewBox="0 0 40 60" role="img" aria-label="ริบบิ้นไว้ทุกข์">
-                        <path fill="#111827" fill-rule="evenodd" d="M20 3C12.5 3 8.5 8.2 8.5 14.5c0 5 2.8 10.2 6 15.3L3.5 56l8.5 2.2L20 39.5l8 18.7 8.5-2.2-11-26.2c3.2-5.1 6-10.3 6-15.3C31.5 8.2 27.5 3 20 3zm0 6.5c3 0 5 2.1 5 5.2 0 3-2 7-5 11.3-3-4.3-5-8.3-5-11.3 0-3.1 2-5.2 5-5.2z"/>
-                    </svg>
-                    <!-- จุดที่ 1: เปลี่ยนจากไอคอนเป็นรูปโลโก้ -->
-                    <div class="bg-white p-1 rounded-xl shadow-md hover:scale-105 transition-transform duration-300 flex-shrink-0 border border-slate-100">
-                        <!-- นำ URL รูปภาพโลโก้ที่แปลงแล้วมาใส่แทนลิงก์ด้านล่างนี้ได้เลยครับ -->
-                        <img src="https://lh3.googleusercontent.com/d/1vGIYgOy7HBq8OpqTmUyGze7jjKxZcJ_q" alt="โลโก้วิทยาลัย" class="w-10 h-10 object-contain rounded-lg">
-                    </div>
-                    <div class="ml-3">
-                        <span class="font-bold text-lg sm:text-xl text-blue-900 tracking-wide block">งานวัดผลและประเมินผล</span>
-                        <span class="text-xs text-slate-500 block -mt-1 font-medium">ฝ่ายวิชาการ</span>
-                    </div>
-                </a>
-                
-                <!-- เมนูสำหรับจอคอมพิวเตอร์ (Desktop Menu) -->
-                <div class="hidden md:flex items-center space-x-3 lg:space-x-5 h-full">
-                    <a href="#home" data-target="home" class="nav-link h-full flex items-center px-2 text-slate-600 hover:text-blue-900 font-medium transition-all duration-150 border-b-3 border-transparent">หน้าแรก</a>
-                    <a href="#news" data-target="news" class="nav-link h-full flex items-center px-2 text-slate-600 hover:text-blue-900 font-medium transition-all duration-150 border-b-3 border-transparent">ข่าวประชาสัมพันธ์</a>
-                    <a href="#documents" data-target="documents" class="nav-link h-full flex items-center px-2 text-slate-600 hover:text-blue-900 font-medium transition-all duration-150 border-b-3 border-transparent">ดาวน์โหลดเอกสาร</a>
-                    <a href="#stats" data-target="stats" class="nav-link h-full flex items-center px-2 text-slate-600 hover:text-blue-900 font-medium transition-all duration-150 border-b-3 border-transparent">ข้อมูลสถิติ</a>
-                    <!-- สวิตช์โหมดไว้อาลัย (จอคอมพิวเตอร์) -->
-                    <button type="button" class="mourning-toggle flex items-center gap-2 px-2.5 py-1.5 rounded-full border border-slate-200 hover:bg-slate-50 text-slate-600 transition-colors" role="switch" aria-checked="false" aria-label="โหมดไว้อาลัย" title="สลับโหมดไว้อาลัย">
-                        <svg class="w-3.5 h-5 flex-shrink-0" viewBox="0 0 40 60" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M20 3C12.5 3 8.5 8.2 8.5 14.5c0 5 2.8 10.2 6 15.3L3.5 56l8.5 2.2L20 39.5l8 18.7 8.5-2.2-11-26.2c3.2-5.1 6-10.3 6-15.3C31.5 8.2 27.5 3 20 3zm0 6.5c3 0 5 2.1 5 5.2 0 3-2 7-5 11.3-3-4.3-5-8.3-5-11.3 0-3.1 2-5.2 5-5.2z"/></svg>
-                        <span class="switch-track"><span class="switch-thumb"></span></span>
-                    </button>
-                </div>
-
-                <!-- ปุ่มเมนูสำหรับหน้าจอมือถือ (Mobile Hamburger Menu) -->
-                <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-blue-900 focus:outline-none p-2 rounded-lg hover:bg-slate-100 transition-colors">
-                        <i data-lucide="menu" class="w-7 h-7"></i>
-                    </button>
-                </div>
-            </div>
+    <main id="main">
+        <div class="container">
+            <div class="notice notice--info load-status" data-load-status role="status" aria-live="polite">กำลังโหลดข้อมูลล่าสุด…</div>
         </div>
-        
-        <!-- เมนูบนมือถือ (เปิด/ปิดอัตโนมัติ) -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 pb-4 shadow-xl absolute w-full z-40">
-            <div class="px-2 pt-2 pb-3 space-y-1">
-                <a href="#home" data-target="home" class="nav-link-mobile block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:text-blue-900 hover:bg-slate-50 border-l-4 border-transparent">หน้าแรก</a>
-                <a href="#news" data-target="news" class="nav-link-mobile block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:text-blue-900 hover:bg-slate-50 border-l-4 border-transparent">ข่าวประชาสัมพันธ์</a>
-                <a href="#documents" data-target="documents" class="nav-link-mobile block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:text-blue-900 hover:bg-slate-50 border-l-4 border-transparent">ดาวน์โหลดเอกสาร</a>
-                <a href="#stats" data-target="stats" class="nav-link-mobile block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:text-blue-900 hover:bg-slate-50 border-l-4 border-transparent">ข้อมูลสถิติ</a>
-                <!-- สวิตช์โหมดไว้อาลัย (มือถือ) -->
-                <button type="button" class="mourning-toggle w-full flex items-center justify-between px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50 border-l-4 border-transparent" role="switch" aria-checked="false" aria-label="โหมดไว้อาลัย" title="สลับโหมดไว้อาลัย">
-                    <svg class="w-4 h-6 flex-shrink-0" viewBox="0 0 40 60" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M20 3C12.5 3 8.5 8.2 8.5 14.5c0 5 2.8 10.2 6 15.3L3.5 56l8.5 2.2L20 39.5l8 18.7 8.5-2.2-11-26.2c3.2-5.1 6-10.3 6-15.3C31.5 8.2 27.5 3 20 3zm0 6.5c3 0 5 2.1 5 5.2 0 3-2 7-5 11.3-3-4.3-5-8.3-5-11.3 0-3.1 2-5.2 5-5.2z"/></svg>
-                    <span class="switch-track"><span class="switch-thumb"></span></span>
-                </button>
-            </div>
-        </div>
-    </nav>
 
-    <!-- พื้นที่แสดงเนื้อหาหลัก (Content View) -->
-    <div class="flex-grow flex flex-col w-full">
-        <div id="data-status" class="hidden max-w-7xl w-[calc(100%-2rem)] mx-auto mt-4 px-4 py-3 rounded-xl border text-sm" role="status" aria-live="polite"></div>
-        
-        <!-- ================= หน้าหลัก (PAGE: HOME) ================= -->
-        <div id="page-home" class="page-section flex-grow flex flex-col">
-            <!-- ส่วนหัวสถาบันสไตล์ทางการและน่าเชื่อถือ -->
-            <!-- ภาพพื้นหลังตั้งค่าได้ที่ CONFIG.heroImageUrl ใน assets/js/app.js -->
-            <header id="home-hero" class="hero-pattern text-white py-14 lg:py-20 shadow-inner overflow-hidden">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="text-center">
-                        <img src="https://lh3.googleusercontent.com/d/1vGIYgOy7HBq8OpqTmUyGze7jjKxZcJ_q" alt="ตราวิทยาลัยพณิชยการเชตุพน" class="w-20 h-20 object-contain bg-white rounded-2xl p-1.5 shadow-xl mb-5 mx-auto">
-                        <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-wide drop-shadow-md leading-tight">งานวัดผลและประเมินผล<br>วิทยาลัยพณิชยการเชตุพน</h1>
-                        <p class="text-lg md:text-xl text-blue-100 mb-8 max-w-2xl mx-auto drop-shadow font-light">
-                            เอกสารราชการ คู่มือ แบบฟอร์ม ข่าวสาร และสถิติทางการศึกษา
-                        </p>
-                        <div class="flex justify-center gap-3 flex-wrap">
-                            <button type="button" data-target="documents" class="bg-white/10 hover:bg-white/20 border border-white/40 text-white font-bold px-6 py-3 rounded-xl shadow-lg transition-all duration-150 flex items-center hover:scale-105">
-                                <i data-lucide="download-cloud" class="w-5 h-5 mr-2"></i> ค้นหาแบบฟอร์มเอกสาร
-                            </button>
-                            <button type="button" data-target="stats" class="bg-white/10 hover:bg-white/20 border border-white/40 text-white font-bold px-6 py-3 rounded-xl shadow-lg transition-all duration-150 flex items-center hover:scale-105">
-                                <i data-lucide="bar-chart-3" class="w-5 h-5 mr-2"></i> ข้อมูลสถิติ
-                            </button>
+        <section class="page" data-page="home" aria-labelledby="home-title">
+            <div class="hero">
+                <div class="container hero__inner">
+                    <h1 class="hero__title" id="home-title">งานวัดผลและประเมินผล</h1>
+                    <p class="hero__lead">แบบฟอร์ม ระเบียบ คู่มือ และประกาศของงานวัดผล วิทยาลัยพณิชยการเชตุพน หาได้จากช่องนี้ช่องเดียว</p>
+
+                    <form class="finder" role="search" data-finder>
+                        <label class="visually-hidden" for="finder-input">ค้นหาแบบฟอร์มและเอกสาร</label>
+                        <div class="finder__box">
+                            <i data-lucide="search" class="icon finder__icon" aria-hidden="true"></i>
+                            <input class="finder__input" id="finder-input" type="search" autocomplete="off"
+                                placeholder="พิมพ์ชื่อแบบฟอร์ม เช่น ทอ.05 หรือ สอบแก้ตัว" aria-describedby="finder-count">
+                            <button class="btn btn--primary finder__submit" type="submit">ค้นหา</button>
                         </div>
+                        <p class="visually-hidden" id="finder-count" aria-live="polite"></p>
+                        <div class="finder__results" data-finder-results hidden></div>
+                    </form>
+
+                    <div class="hero__shortcuts" data-hero-categories aria-label="หมวดเอกสาร"></div>
+                </div>
+            </div>
+
+            <div class="container home-grid">
+                <section aria-labelledby="home-news-title">
+                    <div class="section-head">
+                        <h2 class="section-head__title" id="home-news-title">ประกาศล่าสุด</h2>
+                        <a class="section-head__link" href="#news" data-target="news">ดูประกาศทั้งหมด</a>
                     </div>
-                </div>
-            </header>
+                    <div class="home-news" data-home-news></div>
+                </section>
 
-            <!-- แสดงเนื้อหาล่าสุดที่หน้าแรก -->
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full grid grid-cols-1 lg:grid-cols-3 gap-8">
-                <!-- ฝั่งซ้าย: ข่าวสารเด่น 3 ล่าสุด -->
-                <div class="lg:col-span-2 space-y-6">
-                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
-                        <h2 class="text-2xl font-bold text-blue-950 flex items-center">
-                            <i data-lucide="megaphone" class="w-6 h-6 text-amber-500 mr-2"></i> ข่าวประชาสัมพันธ์
-                        </h2>
-                        <button type="button" data-target="news" class="text-blue-700 hover:text-blue-900 font-bold text-sm flex items-center">
-                            ดูข่าวทั้งหมด <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>
-                        </button>
+                <section class="home-docs surface" aria-labelledby="home-docs-title">
+                    <div class="section-head">
+                        <h2 class="section-head__title" id="home-docs-title">เอกสารเพิ่มล่าสุด</h2>
                     </div>
-                    <div id="home-news-container" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <!-- โหลดข้อมูลอัตโนมัติ -->
-                        <div class="col-span-full py-10 text-center text-slate-400">
-                            <i data-lucide="loader" class="w-8 h-8 animate-spin mx-auto mb-2 text-slate-300"></i> กำลังอัปเดตข่าวใหม่...
-                        </div>
-                    </div>
-                </div>
+                    <ul class="register register--compact" data-home-docs></ul>
+                    <a class="btn btn--secondary home-docs__all" href="#documents" data-target="documents">เปิดทะเบียนเอกสารทั้งหมด</a>
+                </section>
+            </div>
+        </section>
 
-                <!-- ฝั่งขวา: รายการดาวน์โหลดด่วน (3-5 แถวแรก) -->
-                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm h-fit">
-                    <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-4">
-                        <h3 class="font-bold text-lg text-blue-950 flex items-center">
-                            <i data-lucide="files" class="w-5 h-5 text-blue-600 mr-2"></i> เอกสารงานวัดผล
-                        </h3>
-                    </div>
-                    <ul id="home-docs-container" class="space-y-4">
-                        <li class="py-6 text-center text-slate-400 text-sm">
-                            <i data-lucide="loader" class="w-6 h-6 animate-spin mx-auto mb-2 text-slate-300"></i> โหลดแบบฟอร์ม...
-                        </li>
-                    </ul>
-                    <button type="button" data-target="documents" class="w-full mt-6 py-3 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-xl font-bold text-sm transition-all text-center flex items-center justify-center">
-                        <i data-lucide="folder" class="w-4 h-4 mr-2 text-slate-600"></i> เอกสารทั้งหมด
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- ================= หน้าข่าวสาร (PAGE: NEWS) ================= -->
-        <div id="page-news" class="page-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-10 w-full fade-in">
-            <!-- หัวหน้าแบบล็อกติดใต้แถบเมนูขณะเลื่อนดูข้อมูล -->
-            <div class="page-header sticky top-20 z-30 bg-slate-50 flex flex-col md:flex-row md:items-center justify-between mb-8 pt-4 pb-4 border-b-2 border-slate-200">
-                <div>
-                    <h2 class="text-2xl md:text-3xl font-bold text-blue-950 flex items-center">
-                        <div class="p-2 bg-amber-50 rounded-lg mr-3 text-amber-600">
-                            <i data-lucide="megaphone" class="w-8 h-8"></i>
-                        </div>
-                        ข่าวประชาสัมพันธ์
-                    </h2>
-                    <p class="text-slate-500 text-sm mt-1">ประกาศวิทยาลัย กำหนดการสำคัญ และข่าวสาร</p>
-                </div>
-                <!-- ค้นหาข่าวอย่างง่าย -->
-                <div class="mt-4 md:mt-0 w-full md:w-72">
-                    <div class="relative">
-                        <i data-lucide="search" class="w-5 h-5 absolute left-3 top-2.5 text-slate-400"></i>
-                        <input id="news-search" type="text" oninput="handleNewsSearch()" placeholder="พิมพ์คำเพื่อค้นหาประกาศ..." class="pl-10 pr-4 py-2 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none w-full text-sm">
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Grid 3x3 สำหรับจัดการเนื้อหาข่าว 9 ช่องต่อหน้า -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="news-grid-container">
-                <!-- จะนำข้อมูลมาวางด้วย JS -->
-            </div>
-
-            <!-- ชุดควบคุมการสลับหน้า (Pagination Footer) -->
-            <div class="flex justify-center items-center space-x-2 mt-12 pb-6" id="news-pagination">
-                <!-- ปุ่มสลับหน้าจะสร้างโดยอัตโนมัติตามสัดส่วนข่าวจริง -->
-            </div>
-        </div>
-
-        <!-- ================= หน้าดาวน์โหลดเอกสาร (PAGE: DOCUMENTS) ================= -->
-        <div id="page-documents" class="page-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-10 w-full fade-in">
-            <!-- หัวหน้าแบบล็อกติดใต้แถบเมนูขณะเลื่อนดูข้อมูล -->
-            <div class="page-header sticky top-20 z-30 bg-slate-50 flex flex-col md:flex-row md:items-center justify-between mb-8 pt-4 pb-4 border-b-2 border-slate-200">
-                <div>
-                    <h2 class="text-2xl md:text-3xl font-bold text-blue-950 flex items-center">
-                        <div class="p-2 bg-blue-50 rounded-lg mr-3 text-blue-600">
-                            <i data-lucide="download-cloud" class="w-8 h-8"></i>
-                        </div>
-                        แบบฟอร์มเอกสารงานวัดผล
-                    </h2>
-                    <p class="text-slate-500 text-sm mt-1">ดาวน์โหลดระเบียบและคู่มือการวัดผล แบบฟอร์มงานวัดผล</p>
-                </div>
-                <!-- กรองชนิดหมวดหมู่เอกสาร -->
-                <div class="mt-4 md:mt-0 flex flex-col sm:flex-row gap-2">
-                    <select id="doc-category-filter" onchange="handleDocFilter()" class="border border-slate-200 rounded-xl px-4 py-2.5 focus:ring-2 focus:ring-blue-500 outline-none bg-white text-sm font-medium">
-                        <option value="">ทุกหมวดหมู่เอกสาร</option>
-                    </select>
-                </div>
-            </div>
-            
-            <!-- Grid 3x3 แสดงรายการเอกสาร 9 ช่องต่อหน้าพร้อมปุ่มดาวน์โหลดคู่ -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="doc-grid-container">
-                <!-- ข้อมูลจะโหลดลงจุดนี้ -->
-            </div>
-
-            <!-- ชุดควบคุมการสลับหน้าของหมวดเอกสาร -->
-            <div class="flex justify-center items-center space-x-2 mt-12 pb-6" id="doc-pagination">
-                <!-- ปุ่มสร้างอัตโนมัติ -->
-            </div>
-        </div>
-
-        <!-- ================= หน้าแสดงข้อมูลสถิติ (PAGE: STATS) ================= -->
-        <div id="page-stats" class="page-section hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-10 w-full fade-in">
-            <!-- หัวหน้าแบบล็อกติดใต้แถบเมนูขณะเลื่อนดูข้อมูล -->
-            <div class="page-header sticky top-20 z-30 bg-slate-50 flex flex-col md:flex-row md:items-center justify-between mb-8 pt-4 pb-4 border-b-2 border-slate-200">
-                <div>
-                    <h2 class="text-2xl md:text-3xl font-bold text-blue-950 flex items-center">
-                        <div class="p-2 bg-green-50 rounded-lg mr-3 text-green-600">
-                            <i data-lucide="bar-chart-3" class="w-8 h-8"></i>
-                        </div>
-                        ข้อมูลสถิติทางการศึกษา
-                    </h2>
-                    <p class="text-slate-500 text-sm mt-1">รายงานผลสัมฤทธิ์ทางการศึกษา และรายงานสรุปโครงการภายใต้งานวัดผลและประเมินผล</p>
-                </div>
-            </div>
-            
-            <!-- การ์ดแสดงผลข้อมูลสถิติ PDF / รูปภาพ / คำอธิบายแบบสวยงาม -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="stats-grid-container">
-                <!-- แสดงตัวอย่างข้อมูลสถิติที่เปลี่ยนผ่าน Google Sheet -->
-            </div>
-        </div>
-
-    </div>
-
-    <!-- ส่วนท้ายสไตล์แบบทางการน่าเชื่อถือ (Footer) -->
-    <footer class="bg-slate-900 text-slate-300 py-5 md:py-12 mt-auto border-t-4 border-amber-500">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10">
-            <!-- คอลัมน์ที่ 1: ตราสัญลักษณ์และข้อมูลหน่วยงาน -->
-            <!-- บนมือถือ: แสดงเฉพาะส่วนนี้ และกดปุ่มลูกศรเพื่อแสดงข้อมูลอื่น ๆ -->
-            <div class="flex items-center md:items-start justify-between gap-3">
-                <div class="flex items-center space-x-3 md:mb-4">
-                    <!-- จุดที่ 2: เปลี่ยนจากไอคอนเป็นรูปโลโก้ -->
-                    <div class="bg-white p-1.5 rounded-lg flex-shrink-0">
-                        <!-- นำ URL รูปภาพโลโก้ที่แปลงแล้วมาใส่แทนลิงก์ด้านล่างนี้ได้เลยครับ -->
-                        <img src="https://lh3.googleusercontent.com/d/1vGIYgOy7HBq8OpqTmUyGze7jjKxZcJ_q" alt="โลโก้วิทยาลัย" class="w-10 h-10 md:w-12 md:h-12 object-contain rounded-md">
-                    </div>
+        <section class="page" data-page="news" aria-labelledby="news-title" hidden>
+            <div class="page-head">
+                <div class="container page-head__inner">
                     <div>
-                        <h3 class="text-white text-base md:text-lg font-bold leading-tight whitespace-nowrap">งานวัดผลและประเมินผล</h3>
-                        <p class="text-amber-400 text-xs md:text-sm font-medium whitespace-nowrap">วิทยาลัยพณิชยการเชตุพน</p>
+                        <h1 class="page-head__title" id="news-title">ข่าวประชาสัมพันธ์</h1>
+                        <p class="page-head__lead">ประกาศวิทยาลัย กำหนดการสำคัญ และข่าวสาร</p>
+                    </div>
+                    <div class="page-head__tools">
+                        <label class="visually-hidden" for="news-search">ค้นหาประกาศ</label>
+                        <input class="input" id="news-search" type="search" placeholder="ค้นหาประกาศ" data-news-search>
                     </div>
                 </div>
-                <button type="button" id="footer-toggle" class="md:hidden flex items-center gap-1 text-xs font-bold text-slate-300 border border-slate-700 hover:border-amber-500 hover:text-amber-400 rounded-full pl-3 pr-2 py-1.5 transition-colors flex-shrink-0" aria-expanded="false" aria-controls="footer-more">
-                    <span id="footer-toggle-label">เพิ่มเติม</span>
-                    <i data-lucide="chevron-down" class="footer-chevron w-4 h-4 transition-transform"></i>
-                </button>
             </div>
+            <div class="container">
+                <div class="news-grid" data-news-grid></div>
+                <nav class="pagination" data-news-pagination aria-label="หน้าของประกาศ"></nav>
+            </div>
+        </section>
 
-            <!-- ข้อมูลอื่น ๆ: ซ่อนบนมือถือจนกว่าจะกดเปิด (จอคอมแสดงเป็นคอลัมน์ตามปกติ) -->
-            <div id="footer-more" class="footer-collapsible hidden md:contents">
-            
-            <!-- คอลัมน์ที่ 2: ลิงก์ที่เกี่ยวข้อง (จัดระเบียบใหม่) -->
-            <div class="mt-5 md:mt-0">
-                <h3 class="text-white text-lg font-bold mb-5 border-b border-slate-700 pb-2 inline-block">ลิงก์ที่เกี่ยวข้อง</h3>
-                <ul class="space-y-3 text-sm">
-                    <li>
-                        <a href="https://chetupon.ac.th/" target="_blank" class="group flex items-center text-slate-400 hover:text-amber-400 transition-colors">
-                            <span class="w-1.5 h-1.5 rounded-full bg-blue-600 mr-2 group-hover:bg-amber-400 transition-colors"></span>
-                            เว็บไซต์วิทยาลัยพณิชยการเชตุพน
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.facebook.com/chetupon2020" target="_blank" class="group flex items-center text-slate-400 hover:text-amber-400 transition-colors">
-                            <span class="w-1.5 h-1.5 rounded-full bg-blue-600 mr-2 group-hover:bg-amber-400 transition-colors"></span>
-                            งานประชาสัมพันธ์ (Facebook)
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.moe.go.th/" target="_blank" class="group flex items-center text-slate-400 hover:text-amber-400 transition-colors">
-                            <span class="w-1.5 h-1.5 rounded-full bg-blue-600 mr-2 group-hover:bg-amber-400 transition-colors"></span>
-                            กระทรวงศึกษาธิการ
-                        </a>
-                    </li>
-                </ul>
+        <section class="page" data-page="documents" aria-labelledby="documents-title" hidden>
+            <div class="page-head">
+                <div class="container page-head__inner">
+                    <div>
+                        <h1 class="page-head__title" id="documents-title">ทะเบียนเอกสารงานวัดผล</h1>
+                        <p class="page-head__lead">ระเบียบ คู่มือ และแบบฟอร์ม ดาวน์โหลดได้ทั้ง PDF และไฟล์แก้ไขได้</p>
+                    </div>
+                    <div class="page-head__tools">
+                        <label class="visually-hidden" for="documents-search">ค้นหาเอกสาร</label>
+                        <input class="input" id="documents-search" type="search" placeholder="ค้นหาชื่อเอกสาร" data-documents-search>
+                    </div>
+                </div>
+                <div class="container chip-row" data-document-categories aria-label="กรองตามหมวด"></div>
             </div>
+            <div class="container">
+                <p class="result-count" data-documents-count aria-live="polite"></p>
+                <ul class="report-grid report-grid--documents" data-documents-list></ul>
+                <nav class="pagination" data-documents-pagination aria-label="หน้าของเอกสาร"></nav>
+            </div>
+        </section>
 
-            <!-- คอลัมน์ที่ 3: ติดต่อเรา (ข้อมูลสำคัญที่ควรมี) -->
-            <div class="mt-6 md:mt-0">
-                <h3 class="text-white text-lg font-bold mb-5 border-b border-slate-700 pb-2 inline-block">ติดต่อหน่วยงาน</h3>
-                <ul class="space-y-3 text-sm text-slate-400">
-                    <li class="flex items-start">
-                        <i data-lucide="map-pin" class="w-5 h-5 text-amber-500 mr-3 flex-shrink-0 mt-0.5"></i>
-                        <span>126 ถ.ประชาอุทิศ<br>แขวงราษฎร์บูรณะ เขตราษฎร์บูรณะ<br>กรุงเทพมหานคร 10140</span>
-                    </li>
-                    <li class="flex items-center">
-                        <i data-lucide="phone" class="w-5 h-5 text-amber-500 mr-3 flex-shrink-0"></i>
-                        <span>02 427 3399</span>
-                    </li>
-                    <li class="flex items-center">
-                        <i data-lucide="mail" class="w-5 h-5 text-amber-500 mr-3 flex-shrink-0"></i>
-                        <span>watpol.ccc@chetupon.ac.th</span>
-                    </li>
-                </ul>
+        <section class="page" data-page="stats" aria-labelledby="stats-title" hidden>
+            <div class="page-head">
+                <div class="container page-head__inner">
+                    <div>
+                        <h1 class="page-head__title" id="stats-title">ข้อมูลสถิติทางการศึกษา</h1>
+                        <p class="page-head__lead">รายงานผลสัมฤทธิ์ทางการศึกษา และรายงานสรุปโครงการของงานวัดผลและประเมินผล</p>
+                    </div>
+                </div>
             </div>
+            <div class="container">
+                <div class="report-grid" data-stats-grid></div>
             </div>
-        </div>
-        
-        <!-- ส่วนล่างสุด (บนมือถือแสดงเมื่อกดเปิดข้อมูลเพิ่มเติม) -->
-        <div class="footer-collapsible hidden md:flex max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 md:mt-12 pt-4 md:pt-6 border-t border-slate-800 flex-col md:flex-row justify-between items-center text-xs text-slate-500">
-            <p>งานวัดผลและประเมินผล ฝ่ายวิชาการ วิทยาลัยพณิชยการเชตุพน &copy; 2026</p>
-        </div>
-    </footer>
+        </section>
+    </main>
 
-    <script src="assets/js/app.js?v=20261020"></script>
+    <footer data-site-footer></footer>
 </body>
 </html>

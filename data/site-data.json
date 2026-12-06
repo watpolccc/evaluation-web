@@ -1,0 +1,233 @@
+{
+  "status": "success",
+  "news": [
+    {
+      "title": "แนวทางการตั้งค่าคะแนนเก็บ และกำหนดการการรายงานความคืบหน้าการวัดผลและประเมินผล ภาคเรียนที่ 1 ปีการศึกษา 2569",
+      "date": "5/6/2569",
+      "type": "PDF",
+      "link": "https://drive.google.com/file/d/1YQVQ0UNd9Tttq7r7c1JzuMGDXbBo8SMi/view"
+    },
+    {
+      "title": "การกำหนดค่าเป้าหมายของคุณภาพผู้เรียนของวิทยาลัยพณิชยการเชตุพน ปีการศึกษา 2569",
+      "date": "12/5/2569",
+      "type": "PDF",
+      "link": "https://drive.google.com/file/d/1miO3oka0BbVo4a4bR-fS9hXrgdkvyTkQ/view"
+    },
+    {
+      "title": "คู่มือการรายงานผู้เรียนไม่มีสิทธิ์เข้ารับการประเมินผลปลายภาคเรียน (ข.ร.)",
+      "date": "19/8/2569",
+      "type": "Video",
+      "link": "https://drive.google.com/file/d/1KFvatmGnUwm0Ql6UYFD_Xk3QPFhMP3Ij/view?usp=sharing"
+    },
+    {
+      "title": "ระบบติดตามการขาดเรียน นักเรียน นักศึกษา วิทยาลัยพณิชยการเชตุพน",
+      "date": "19/8/2569",
+      "type": "WEB",
+      "link": "https://sats.chetupon.ac.th/"
+    },
+    {
+      "title": "ตารางสอบปลายภาคเรียนที่ 1 ปีการศึกษา 2569",
+      "date": "3/9/2569",
+      "type": "WEB",
+      "link": "https://watpolccc.github.io/examche/"
+    },
+    {
+      "title": "ประกาศรายชื่อนักเรียน นักศึกษา ที่ไม่มีสิทธิ์เข้ารับการวัดและประเมินผลปลายภาคเรียนที่ 1 ปีการศึกษา 2569",
+      "date": "3/9/2569",
+      "type": "PDF",
+      "link": "https://drive.google.com/drive/folders/1jZL67yVQSh5Uh9DfkPRrpLxewZR86O6w"
+    },
+    {
+      "title": "กำหนดการและตารางการสอบแก้ตัว 0 ม.ส. ภาคเรียนที่ 1 ปีการศึกษา 2569",
+      "date": "24/9/2569",
+      "type": "JPG",
+      "link": "https://drive.google.com/file/d/120WBLj7S3aoZ-75VVrDDQmd0-4BSIH1m/view?usp=sharing"
+    }
+  ],
+  "documents": [
+    {
+      "name": "ระเบียบกระทรวงศึกษาธิการ ว่าด้วยการจัดการศึกษาและการประเมินผลการเรียนตามหลักสูตรประกาศนียบัตรวิชาชีพชั้นสูง พ.ศ.2568",
+      "category": "ระเบียบและคู่มือ",
+      "link1": "https://drive.google.com/file/d/1cb_CkNmek89LsQviZ5AgnuKlJXY5Wpbl/view",
+      "type1": "PDF",
+      "link2": "",
+      "type2": ""
+    },
+    {
+      "name": "ระเบียบกระทรวงศึกษาธิการ ว่าด้วยการจัดการศึกษาและการประเมินผลการเรียนตามหลักสูตรประกาศนียบัตรวิชาชีพ พ.ศ.2568",
+      "category": "ระเบียบและคู่มือ",
+      "link1": "https://drive.google.com/file/d/1wWwkwG_vhL1eXA8XyOHLJBhTUAXWRzmg/view",
+      "type1": "PDF",
+      "link2": "",
+      "type2": ""
+    },
+    {
+      "name": "ประกาศคณะกรรมการการอาชีวศึกษา เรื่อง หลักเกณฑ์และวิธีการเทียบโอนความรู้และประสบการณ์รายวิชา พ.ศ.2567",
+      "category": "ระเบียบและคู่มือ",
+      "link1": "https://drive.google.com/file/d/1ZVupyLvcXZgunpi23-QMTtRy41eTKMxa/view",
+      "type1": "PDF",
+      "link2": "",
+      "type2": ""
+    },
+    {
+      "name": "ประกาศคณะกรรมการการอาชีวศึกษา เรื่อง หลักเกณฑ์และวิธีการประเมินมาตรฐานวิชาชีพ พ.ศ.2568",
+      "category": "ระเบียบและคู่มือ",
+      "link1": "https://drive.google.com/file/d/1HIr_JCemanBFUUWJvL29r8ybg5a_C_ZK/view",
+      "type1": "PDF",
+      "link2": "",
+      "type2": ""
+    },
+    {
+      "name": "ทอ.05 แบบเสนอขออนุมัติผลการประเมินเทียบโอนความรู้และประสบการณ์รายวิชา ",
+      "category": "แบบฟอร์มผู้เรียน",
+      "link1": "https://drive.google.com/file/d/1yrOWacJFNJ7nUdDKA7gfsuNGkzZFfFck/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1J1NfGwc_zD1hac2A_izNobU8Xioh-mHL/view",
+      "type2": "Word"
+    },
+    {
+      "name": "ทอ.04 แบบสรุปผลการประเมินความรู้และประสบการณ์รายวิชา ",
+      "category": "แบบฟอร์มผู้เรียน",
+      "link1": "https://drive.google.com/file/d/1lf0Brt1N38LWewuB7TrD_MbM6jhu2p0Q/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1piyMn7ohxB4yf0fGc2oWhva3I7MXuig-/view",
+      "type2": "Word"
+    },
+    {
+      "name": "ทอ.03 แบบคำร้องขอรับการประเมินเบื้องต้นและประเมินเทียบโอนความรู้และประสบการณ์รายวิชา",
+      "category": "แบบฟอร์มผู้เรียน",
+      "link1": "https://drive.google.com/file/d/10RMgUQkPZhV8JZjCFAh5HZJWiEmCrqqd/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1HTAk93YfTpABObzDtcEJKCSlx2TejNFv/view",
+      "type2": "Word"
+    },
+    {
+      "name": "ทอ.02 ฟอร์มขอเทียบโอนผลการเรียน",
+      "category": "แบบฟอร์มผู้เรียน",
+      "link1": "https://drive.google.com/file/d/1K8QfRSCNbTvwrjvYvHC3EQG68rdG6dTI/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1YWE0nipKIUUL1pWE0Buhs3E33cgwRZNr/view",
+      "type2": "Word"
+    },
+    {
+      "name": "ทอ.01 ฟอร์มขอโอนผลการเรียน",
+      "category": "แบบฟอร์มผู้เรียน",
+      "link1": "https://drive.google.com/file/d/1T2J81de5zzU7w9r1181cP9wiaQxHlpRm/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1lda0ewMBG13l2MCqoU-Ne_ZOwVGbtE3F/view",
+      "type2": "Word"
+    },
+    {
+      "name": "วป.8 ฟอร์มข้อเลื่อนสอบปลายภาคเรียน",
+      "category": "แบบฟอร์มผู้เรียน",
+      "link1": "https://drive.google.com/file/d/1-hfHnTpfAiUTfUUIyrWHXELmKLu_5Ncj/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1UFb56uWe5axQvtGgmgJKp24y-S4Yx_42/view",
+      "type2": "Word"
+    },
+    {
+      "name": "วป.2 ฟอร์มขออนุญาตเข้าห้องสอบ โดยครูที่ปรึกษารับรอง",
+      "category": "แบบฟอร์มผู้เรียน",
+      "link1": "https://drive.google.com/file/d/1Rd0L5CaZwQPhCphPVp9w6ZKIsUwBp-F0/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1bijLnzbY45MnTNzpZxhFr1ZzJw5o3it4/view",
+      "type2": "Word"
+    },
+    {
+      "name": "ฟอร์มรายงานผลการเรียน สัปดาห์ปรับพื้นฐาน (3 สัปดาห์)",
+      "category": "แบบฟอร์มครู",
+      "link1": "https://drive.google.com/file/d/1s9Fknw2FS_HQJGuFWJAeoqmSyPCwNSrT/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1iFdxawEimSC74s5hLXFoqpv-B7Oj_sff/view",
+      "type2": "Excel"
+    },
+    {
+      "name": "ฟอร์มรายงานผลการเรียน กรณีผู้เรียนไม่มีชื่อในระบบ",
+      "category": "แบบฟอร์มครู",
+      "link1": "https://drive.google.com/file/d/13lJbOOl9ppEzs-jI6mQLiCAr_fy7cqMm/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1t5NPfKPvsnFhvLFMMbe9brhxNm4c-W0b/view",
+      "type2": "Excel"
+    },
+    {
+      "name": "ฟอร์มส่งข้อสอบปลายภาคเรียน",
+      "category": "แบบฟอร์มครู",
+      "link1": "https://drive.google.com/file/d/125mMlXsX5JlJGhpDn0HgGvbjLgvIGGCn/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1isxQjFoHPzAga4IGYYT2iSIzxIZqMmTV/view",
+      "type2": "Word"
+    },
+    {
+      "name": "วป.7 ฟอร์มรายงานผลการเรียน ม.ส.",
+      "category": "แบบฟอร์มครู",
+      "link1": "https://drive.google.com/file/d/1tc-oaNCWS_OEzAiQg0Z-hjz7BAI_cumD/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1_x-hJrkEz0equK0JFXa1l_quxenhvktt/view",
+      "type2": "Word"
+    },
+    {
+      "name": "วป.6/2 ฟอร์มรายงานผลการเรียน 0 ระดับชั้น ปวส.",
+      "category": "แบบฟอร์มครู",
+      "link1": "https://drive.google.com/file/d/1PRMt1IBUYU9t8oM3guYKlp_Cd2254aUE/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1RhAE6D5rk0yMG4ssvNIAufI0OyxQ9w3a/view",
+      "type2": "Word"
+    },
+    {
+      "name": "วป.6/1 ฟอร์มรายงานผลการเรียน 0 ระดับชั้น ปวช.",
+      "category": "แบบฟอร์มครู",
+      "link1": "https://drive.google.com/file/d/1FvzXCQqDwz3S1esXPp6Fg4BZSuxCQQML/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1dKpo5QGhh2R1G9_Iy1Vd16x--L4WoP2l/view",
+      "type2": "Word"
+    },
+    {
+      "name": "บันทึก ขอปรับระดับคะแนน",
+      "category": "แบบฟอร์มครู",
+      "link1": "https://drive.google.com/file/d/1NDJBQkutec9YICQbFHFqGaONco7Ny7I4/view",
+      "type1": "PDF",
+      "link2": "https://drive.google.com/file/d/1UMTOOzLrG749uQxiAIbnzs5Dfzkh49hI/view",
+      "type2": "Word"
+    }
+  ],
+  "stats": [
+    {
+      "title": "ผลการสอบ V-NET 2564",
+      "description": "รายละเอียดผลการสอบ V-NET ปีการศึกษา 2564",
+      "link": "https://drive.google.com/drive/folders/1_-nOu2bCNF0MtMo_T3eIMoIF3LVBgpBn",
+      "imageUrl": "https://drive.google.com/file/d/1MA_M25bNvU-INrM1tZcKsb9QMYcZ6kCQ/view?usp=drive_link"
+    },
+    {
+      "title": "ผลการสอบ V-NET 2565",
+      "description": "รายละเอียดผลการสอบ V-NET ปีการศึกษา 2565",
+      "link": "https://drive.google.com/drive/folders/1x3cidI0m0dKS3qRAawQf2OIwxYK6qDGo",
+      "imageUrl": "https://drive.google.com/file/d/1EZ2oTefP6G2HJOnZ_Gj34Ga97gxBNlT9/view?usp=drive_link"
+    },
+    {
+      "title": "ผลการสอบ V-NET 2566",
+      "description": "รายละเอียดผลการสอบ V-NET ปีการศึกษา 2566",
+      "link": "https://drive.google.com/drive/folders/16MMhCX0hdnZBLoFDJqXHJXkQh54ehvvH",
+      "imageUrl": "https://drive.google.com/file/d/1Lg-xy1V9xKZNknhS8B7KFoSttaRid2kG/view?usp=drive_link"
+    },
+    {
+      "title": "ผลการสอบ V-NET 2567",
+      "description": "รายละเอียดผลการสอบ V-NET ปีการศึกษา 2567",
+      "link": "https://drive.google.com/drive/folders/1DIryQ8TGKDZeEoZBAdOJVqRazY5IAzxp",
+      "imageUrl": "https://drive.google.com/file/d/1sKM1hjtZKGrIVG0tIy9YVWWUKE0saoJd/view?usp=drive_link"
+    },
+    {
+      "title": "ผลการสอบ V-NET 2568",
+      "description": "รายละเอียดผลการสอบ V-NET ปีการศึกษา 2568",
+      "link": "https://drive.google.com/drive/folders/17wKRk0S-vvmq-0QYtcDOrAqgrUZo0xQo",
+      "imageUrl": "https://drive.google.com/file/d/1D1wyLbWDUCQxMtpQq6sA2sEH0mvWIClQ/view?usp=sharing"
+    },
+    {
+      "title": "ผลการเรียน รายวิชาปรับพื้นฐาน",
+      "description": "รายละเอียดผลการเรียนปรับพื้นฐาน ปีการศึกษา 2566 - 2569",
+      "link": "https://drive.google.com/drive/u/0/folders/1TIB78PCcUwEYfDhzCQg6pgIGOzmtMu4U",
+      "imageUrl": "https://drive.google.com/file/d/1i5BxfPm61XYsc4WTOcvNP6C5W6B1Hsxj/view?usp=drive_link"
+    }
+  ],
+  "generatedAt": "2026-12-06T15:30:30.867Z",
+  "syncedAt": "2026-12-06T15:30:30.890Z"
+}
