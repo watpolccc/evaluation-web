@@ -5,7 +5,8 @@ export const NAV_ITEMS = Object.freeze([
     { id: "home", label: "หน้าแรก", path: "", hash: "" },
     { id: "news", label: "ข่าวประชาสัมพันธ์", path: "", hash: "#news" },
     { id: "documents", label: "เอกสาร", path: "", hash: "#documents" },
-    { id: "stats", label: "สถิติ", path: "", hash: "#stats" }
+    { id: "stats", label: "สถิติ", path: "", hash: "#stats" },
+    { id: "exam", label: "ตารางสอบปลายภาค", url: "https://watpolccc.github.io/examche/" }
 ]);
 
 const HOME_SECTIONS = new Set(["home", "news", "documents", "stats"]);
@@ -13,6 +14,7 @@ const HOME_SECTIONS = new Set(["home", "news", "documents", "stats"]);
 const RIBBON_SVG = `<svg class="mourning-ribbon" viewBox="0 0 40 60" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M20 3C12.5 3 8.5 8.2 8.5 14.5c0 5 2.8 10.2 6 15.3L3.5 56l8.5 2.2L20 39.5l8 18.7 8.5-2.2-11-26.2c3.2-5.1 6-10.3 6-15.3C31.5 8.2 27.5 3 20 3zm0 6.5c3 0 5 2.1 5 5.2 0 3-2 7-5 11.3-3-4.3-5-8.3-5-11.3 0-3.1 2-5.2 5-5.2z"/></svg>`;
 
 export function navHref(item, root, onHomePage) {
+    if (item.url) return item.url;
     if (onHomePage && HOME_SECTIONS.has(item.id)) return item.hash || "./";
     return `${root}${item.path}${item.hash}`;
 }
@@ -20,7 +22,8 @@ export function navHref(item, root, onHomePage) {
 function navLinks(root, onHomePage, className) {
     return NAV_ITEMS.map(item => {
         const routed = onHomePage && HOME_SECTIONS.has(item.id);
-        return `<a class="${className}" href="${navHref(item, root, onHomePage)}" data-nav="${item.id}"${routed ? ` data-target="${item.id}"` : ""}>${item.label}</a>`;
+        const external = item.url ? ` target="_blank" rel="noopener"` : "";
+        return `<a class="${className}" href="${navHref(item, root, onHomePage)}" data-nav="${item.id}"${external}${routed ? ` data-target="${item.id}"` : ""}>${item.label}${item.url ? icon("external-link") : ""}</a>`;
     }).join("");
 }
 
@@ -72,7 +75,7 @@ function footerHtml(root) {
                 <h2 class="site-footer__heading">ลิงก์ที่เกี่ยวข้อง</h2>
                 <ul class="site-footer__list">
                     <li><a href="https://chetupon.ac.th/" target="_blank" rel="noopener">เว็บไซต์วิทยาลัยพณิชยการเชตุพน</a></li>
-                    <li><a href="https://www.facebook.com/chetupon2020" target="_blank" rel="noopener">งานประชาสัมพันธ์ (Facebook)</a></li>
+                    <li><a href="https://www.facebook.com/chetupon2020" target="_blank" rel="noopener">งานศูนย์ดิจิทัลและสื่อสารองค์กร วิทยาลัยพณิชยการเชตุพน</a></li>
                     <li><a href="https://www.moe.go.th/" target="_blank" rel="noopener">กระทรวงศึกษาธิการ</a></li>
                 </ul>
             </div>
@@ -85,7 +88,7 @@ function footerHtml(root) {
                 </ul>
             </div>
         </div>
-        <div class="container site-footer__legal">งานวัดผลและประเมินผล ฝ่ายวิชาการ วิทยาลัยพณิชยการเชตุพน &copy; ${new Date().getFullYear() + 543}</div>`;
+        <div class="container site-footer__legal">งานวัดผลและประเมินผล ฝ่ายวิชาการ วิทยาลัยพณิชยการเชตุพน</div>`;
 }
 
 function syncMourningToggles() {

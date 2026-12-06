@@ -725,6 +725,7 @@ html.mourning .switch-thumb {
 }
 
 .site-footer__name {
+    white-space: nowrap;
     font-family: var(--font-display);
     font-size: var(--fs-md);
     font-weight: var(--fw-semibold);
