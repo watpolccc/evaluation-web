@@ -2,12 +2,6 @@
   "status": "success",
   "news": [
     {
-      "title": "แนวทางการตั้งค่าคะแนนเก็บ และกำหนดการการรายงานความคืบหน้าการวัดผลและประเมินผล ภาคเรียนที่ 1 ปีการศึกษา 2569",
-      "date": "5/6/2569",
-      "type": "PDF",
-      "link": "https://drive.google.com/file/d/1YQVQ0UNd9Tttq7r7c1JzuMGDXbBo8SMi/view"
-    },
-    {
       "title": "การกำหนดค่าเป้าหมายของคุณภาพผู้เรียนของวิทยาลัยพณิชยการเชตุพน ปีการศึกษา 2569",
       "date": "12/5/2569",
       "type": "PDF",
@@ -32,7 +26,7 @@
       "link": "https://drive.google.com/file/d/120WBLj7S3aoZ-75VVrDDQmd0-4BSIH1m/view?usp=sharing"
     },
     {
-      "title": "การตั้งค่าคะแนนเก็บในระบบ RMS ",
+      "title": "คู่มือการตั้งค่าคะแนนเก็บในระบบ RMS อัพเดทภาคเรียนที่ 2/2569",
       "date": "7/12/2569",
       "type": "Video",
       "link": "https://drive.google.com/drive/folders/1Et80FUTbweUPAnb90p_fLvx9s-62ukFN?usp=sharing"
@@ -222,6 +216,6 @@
       "imageUrl": "https://drive.google.com/file/d/1i5BxfPm61XYsc4WTOcvNP6C5W6B1Hsxj/view?usp=drive_link"
     }
   ],
-  "generatedAt": "2026-12-06T17:12:20.148Z",
-  "syncedAt": "2026-12-06T17:12:20.659Z"
+  "generatedAt": "2026-12-06T22:29:48.816Z",
+  "syncedAt": "2026-12-06T22:29:49.824Z"
 }
